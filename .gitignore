@@ -1,0 +1,9 @@
+(
+echo node_modules
+echo dist
+echo .env
+echo backend/.env
+echo frontend/.env
+echo npm-debug.log
+echo .DS_Store
+) > .gitignore
